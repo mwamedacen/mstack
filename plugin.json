@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mstack",
+  "version": "0.1.0",
+  "description": "A personal set of agent skills, kept harness- and model-independent: careful document revision, conversation mining, and Orca agent coordination.",
+  "author": { "name": "mwamedacen" },
+  "homepage": "https://github.com/mwamedacen/mstack",
+  "repository": "https://github.com/mwamedacen/mstack",
+  "keywords": ["skills", "agent-skills", "orca", "documents", "orchestration"]
+}

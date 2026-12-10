@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Private words the check must refuse (see docs/authoring.md)
+.privacy-denylist

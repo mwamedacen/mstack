@@ -1,0 +1,11 @@
+{
+  "name": "mstack",
+  "owner": { "name": "mwamedacen" },
+  "plugins": [
+    {
+      "name": "mstack",
+      "source": "./",
+      "description": "A personal set of agent skills, kept harness- and model-independent: careful document revision, conversation mining, and Orca agent coordination."
+    }
+  ]
+}

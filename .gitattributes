@@ -1,0 +1,2 @@
+# LF everywhere: the repo ships POSIX shell scripts, and the check reads SKILL.md line by line.
+* text=auto eol=lf
